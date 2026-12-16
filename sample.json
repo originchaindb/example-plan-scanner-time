@@ -1,0 +1,17 @@
+[
+  {
+    "id": "Letters",
+    "pages": 80,
+    "rate": 10
+  },
+  {
+    "id": "Maps",
+    "pages": 24,
+    "rate": 2
+  },
+  {
+    "id": "Notes",
+    "pages": 120,
+    "rate": 20
+  }
+]

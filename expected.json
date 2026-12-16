@@ -1,0 +1,21 @@
+[
+  [
+    {
+      "id": "Letters",
+      "minutes": 8
+    },
+    {
+      "id": "Maps",
+      "minutes": 12
+    },
+    {
+      "id": "Notes",
+      "minutes": 6
+    }
+  ],
+  [
+    {
+      "serial_minutes": 26
+    }
+  ]
+]
