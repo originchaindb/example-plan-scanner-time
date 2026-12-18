@@ -1,6 +1,6 @@
 # Plan scanner time
 
-**Archive digitisation** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3010) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#plan-scanner-time)
+**Archive digitisation** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3010)
 
 **When will a shared scanner be free?** A small archive shares one scanner. Maps take longer per page than notes, so total pages alone won't tell the next person when to come back.
 
